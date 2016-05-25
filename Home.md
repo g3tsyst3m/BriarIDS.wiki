@@ -1,3 +1,4 @@
-Welcome to the BriarIDS wiki!
+###Welcome to the BriarIDS wiki!  
+You can find helpful information below to guide you in setting up your new home-based network IDS
 
-There's nothing here yet but soon there will be... ;)
+
