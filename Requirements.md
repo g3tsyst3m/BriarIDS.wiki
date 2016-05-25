@@ -1,6 +1,7 @@
 ###<u>What you'll need to get this up and running:</u>
 
-
+Hardware Dependencies
+=====================
 * **A Raspberry PI unit B model.  You can try the model A if that's all you could manage to get your hands on, but it will be very sluggish.**  
  * https://thepihut.com/search?type=product&q=b
 * **At least a 16 Gig SDCARD**
@@ -13,3 +14,7 @@
  * http://www.amazon.com/IOGEAR-MicroSD-Reader-Writer-GFR204SD/dp/B0046TJG1U
 * **Raspbian OS**
  * https://www.raspberrypi.org/downloads/raspbian/
+
+Software Dependencies
+============================================
+**sudo apt-get install -y python-qt4 python2.7**
