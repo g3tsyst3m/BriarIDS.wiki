@@ -2,3 +2,5 @@
 You can find helpful information below to guide you in setting up your new home-based network IDS
 
 [1. Requirements](https://github.com/musicmancorley/BriarIDS/wiki/Requirements)
+
+[2. Installation](https://github.com/musicmancorley/BriarIDS/wiki/Installation)
