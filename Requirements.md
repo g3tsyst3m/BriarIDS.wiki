@@ -17,7 +17,7 @@ Hardware Dependencies
 
 Software Dependencies
 ============================================
-**sudo apt-get install -y python-qt4 python2.7**
+**sudo apt-get install -y python-qt4 python2.7 lxterminal**
 
 * You can use ssh -X for x forwarding OR the Xming software package for forwarding the GUI that gets displayed on the PI over to your main computer
  * https://sourceforge.net/projects/xming/
