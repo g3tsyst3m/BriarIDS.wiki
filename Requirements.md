@@ -2,7 +2,7 @@
 
 Hardware Dependencies
 =====================
-* **A Raspberry PI unit B model.  You can try the model A if that's all you could manage to get your hands on, but it will be very sluggish.**  
+* **A Raspberry PI unit B model or better (preferably something with more than 256 MB of RAM).  You can try the model A if that's all you could manage to get your hands on, but it will be very sluggish.**  
  * https://thepihut.com/search?type=product&q=b
 * **At least a 16 Gig SDCARD**
  * http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=sd+card+&rh=i%3Aaps%2Ck%3Asd+card+
