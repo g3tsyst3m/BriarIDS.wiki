@@ -12,4 +12,4 @@ Now try: **sudo python BriarIDS.py**
 
 26/5/2016 -- 21:19:31 - <Error> - [ERRCODE: SC_ERR_UNDEFINED_VAR(101)] - Variable "AIM_SERVERS" is not defined in configuration file  
 <hr>
-**You can fix this simply by adding in the $AIM_SERVERS global variable in '/opt/suricata/etc/suricata/suricata.yaml'**
+**You can fix this and other similar errors like it by simply adding in the $AIM_SERVERS,etc global variable in '/opt/suricata/etc/suricata/suricata.yaml'**
