@@ -14,7 +14,7 @@ Now try: **sudo python BriarIDS.py**
 <hr>
 **You can fix this and other similar errors like it by simply adding in the $AIM_SERVERS,etc global variable in '/opt/suricata/etc/suricata/suricata.yaml'**
 
-<b>Snorby not displaying captured logs?</b>
+<b>If you've installed Snorby yourself and it is not displaying captured logs...</b>
 
 make sure Barnyard is running:
 
