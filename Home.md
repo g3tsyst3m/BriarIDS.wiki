@@ -8,3 +8,5 @@ You can find helpful information below to guide you in setting up your new home-
 [3. Common Issues](https://github.com/musicmancorley/BriarIDS/wiki/Common-Issues)
 
 [4. Deployment Instructions](https://github.com/musicmancorley/BriarIDS/wiki/Deployment-Instructions)
+
+[5. Tomato Config](https://github.com/musicmancorley/BriarIDS/wiki/Tomato-config-instructions-setup)
