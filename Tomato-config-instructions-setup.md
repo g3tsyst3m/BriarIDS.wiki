@@ -13,7 +13,7 @@
 <b><u>Additional configuration options</b></u><br>
 If you would like to monitor your entire LAN including ALL outbound and inbound connections from all devices (REALLY slows down network), then do the following (assuming your lan IP is 192.168.1.1/24):<br> <b>/usr/sbin/iptables -t mangle -I PREROUTING -s 192.168.1.1/24 -j ROUTE --gw [RaspberryPI-IP-address] --tee </b>
 
-How about individual devices?  try this:<br> <b>/usr/sbin/iptables -t mangle -I PREROUTING -s 192.168.1.134/32 -j ROUTE --gw [RaspberryPI-IP-address] --tee </b>
+How about individual devices?  try this (192.168.1.134 is simply an example machine):<br> <b>/usr/sbin/iptables -t mangle -I PREROUTING -s 192.168.1.134/32 -j ROUTE --gw [RaspberryPI-IP-address] --tee </b>
 
 that's it for now!
 ***
