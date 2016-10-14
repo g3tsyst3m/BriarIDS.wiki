@@ -12,7 +12,7 @@ Now try: **sudo python BriarIDS.py**
 
 26/5/2016 -- 21:19:31 - <Error> - [ERRCODE: SC_ERR_UNDEFINED_VAR(101)] - Variable "AIM_SERVERS" is not defined in configuration file  
 <hr>
-**You can fix this and other similar errors like it by simply adding in the $AIM_SERVERS,etc global variable in '/opt/suricata/etc/suricata/suricata.yaml'**
+**You can fix this and other similar errors like it by simply running "Check Suricata Config" in the Briar Menu**
 
 <b>If you've installed Snorby yourself and it is not displaying captured logs...</b>
 
