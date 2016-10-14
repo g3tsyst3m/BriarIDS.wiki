@@ -1,5 +1,5 @@
-**The layout below is how I have this configured for my personal deployment:**
-![deployment](BriarIDS/deployimage.png)
+**The crude layout below is how I have this configured for my personal deployment:**
+<img src="https://github.com/musicmancorley/BriarIDS/blob/master/deployimage.png?raw=true">
 
 This will capture information from outside attacks (portscans, web server attacks, etc) against your public IP and also check suspicious activity within your home environment
 
