@@ -1,3 +1,3 @@
 <b><u>Pi Zero - Running Suricata</b></u>
-<img src="https://github.com/musicmancorley/BriarIDS/blob/master/stats_suricata.png?raw=true" width="1000" height="150">
+<img src="https://github.com/musicmancorley/BriarIDS/blob/master/stats_suricata.png?raw=true" width="1500" height="200">
 <br>More to come...
