@@ -7,4 +7,5 @@
 3. Needs to be run as root user or using sudo
 4. type: <br>sudo cp ../.Xauthority /root/<br>
          sudo python BriarIDS.py
-5. The rest should be fairly straight forward
+5. Now the menu should be visible.  The first button installs Suricata.  I will update this soon so it is more self-explanatory what it is installing.  The remaining buttons are more self-explanatory.
+6. Once you start the suricata install, an install script can be followed by typing the following in a separate terminal: tail -f /usr/local/src/install_log.log
