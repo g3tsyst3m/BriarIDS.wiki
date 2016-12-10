@@ -14,3 +14,5 @@ You can find helpful information below to guide you in setting up your new home-
 [6. Performance](https://github.com/musicmancorley/BriarIDS/wiki/Performance)
 
 [7. Bro Demo](https://github.com/musicmancorley/BriarIDS/wiki/Bro-demo-using-Critical-Stack-agent)
+
+[8. Configure Bro and Intel Critical-Stack Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Critical-Stack-Agent)
