@@ -2,7 +2,7 @@
 
 Hardware Dependencies
 =====================
-* **A Raspberry PI unit B model, version 2 or 3 should work just fine.  I have not tested Pi Zero.**  
+* **A Raspberry PI unit B model, version 2 or 3 should work just fine.  Pi Zero works too!**  
  * https://thepihut.com/search?type=product&q=b
 * **At least a 16 Gig SDCARD**
  * http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=sd+card+&rh=i%3Aaps%2Ck%3Asd+card+
