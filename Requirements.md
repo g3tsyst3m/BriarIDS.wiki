@@ -4,7 +4,7 @@ Hardware Dependencies
 =====================
 * **A Raspberry PI unit B model, version 3 seems to cooperate best.  Pi Zero works too!**  
  * https://thepihut.com/search?type=product&q=b
-* **At least a 16 Gig SDCARD**
+* **At least an 8GB SDCARD, 16 GB recommended**
  * http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=sd+card+&rh=i%3Aaps%2Ck%3Asd+card+
 * **An ethernet cable and 1 NIC port (Raspberry Pi B unit comes with this NIC requirement)**
   * Contrary to the conventional standard of using two nics, one for monitoring and one for management, you really only need one NIC.  
