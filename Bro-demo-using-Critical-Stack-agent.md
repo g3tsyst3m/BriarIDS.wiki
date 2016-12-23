@@ -1,4 +1,4 @@
-Here's the video: https://youtu.be/lfnoSU_N9ac
+Here's the video: https://www.youtube.com/watch?v=z_YuNLC1r6w
 
 <b>ok, let's first start bro like so:</b><br>
 pi@raspberrypi:/opt/nsm/bro/bin $ sudo ./broctl
