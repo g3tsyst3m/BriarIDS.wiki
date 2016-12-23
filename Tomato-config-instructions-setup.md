@@ -6,7 +6,7 @@
 2. SSH into your Tomato Router.  You will be greeted with a friendly banner message
 3. Issue the commands below accordingly to monitor your entire LAN/WAN traffic.  The commands below have been updated recently and seem to cooperate much better without hardly any noticable slowdown with network speeds, etc:<br>
 <b>/sbin/modprobe ipt_ROUTE</b><br>
-<b>/usr/sbin/iptables -t mangle -A PREROUTING -j ROUTE --gw 192.168.1.137 --tee </b>
+<b>/usr/sbin/iptables -t mangle -A PREROUTING -j ROUTE --gw 192.168.1.137 --tee </b><br>
 <b>/usr/sbin/iptables -t mangle -A POSTROUTING -j ROUTE --gw 192.168.1.137 --tee </b>
 
 4. Watch the packets start to roll in to your IDS!
