@@ -1,7 +1,7 @@
 * <u>X11 connection rejected because of wrong authentication.  BriarIDS.py: cannot connect to X server localhost:10.0</u>
  * This is due to the <b>.Xauthority</b> file not existing in the root base directory.  
-You can fix this by doing the following: **sudo cp ~/.Xauthority /root/** <br>
-and/or<br>
+You can fix this by doing the following as user 'pi': **sudo cp ~/.Xauthority /root/** <br>
+or issuing the following command as user: root<br>
 **xauth merge /home/pi/.Xauthority**
 
 Now try: **sudo python BriarIDS.py**
