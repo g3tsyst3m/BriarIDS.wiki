@@ -8,7 +8,7 @@ While Suricata pulls in packets it simultaneously looks for files within those p
 
 This <b>MUST</b> be configured in the suricata.yaml file prior to using the new Virus Total Scan Feature.  Here's how to do it:
 
-sudo nano /opt/suricata/etc/suricata/suricata.yaml
+<b>sudo nano /opt/suricata/etc/suricata/suricata.yaml</b>
 
 find this section in the config:
 
