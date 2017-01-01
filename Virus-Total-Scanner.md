@@ -19,7 +19,8 @@ find this section in the config:
       force-md5: no     # force logging of md5 checksums<br>
       force-filestore: yes # force storing of all files<br>
       #waldo: file.waldo # waldo file to store the file_id across runs <br><br>
-make yours look like mine.  
+
+make yours look like my config above  
 
 last add the rule itself into Suricata's rules folder:
 
