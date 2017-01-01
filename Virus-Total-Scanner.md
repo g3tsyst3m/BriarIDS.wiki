@@ -24,7 +24,7 @@ make yours look like mine.
 
 last add the rule itself into Suricata's rules folder:
 
-<b>sudo nano /opt/suricata/etc/suricata/rules/files.rules</b> 
+<b>sudo nano /opt/suricata/etc/suricata/rules/files.rules</b><br> 
 alert http any any -> any any (msg:"FILE store all"; filestore; sid:1; rev:1;)
 
 save the newly created rule and that's it!  Run BriarIDS to try out the new feature
