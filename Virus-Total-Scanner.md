@@ -6,7 +6,7 @@ How it works
 ============
 While Suricata pulls in packets it simultaneously looks for files within those packets and extracts them for you.  These get placed here: <b>/var/log/suricata/files/</b>
 
-This <b>MUST</b> be configured in the suricata.yaml file prior to using the new Virus Total Scan Feature.  Here's how to do it:
+This <b>MUST</b> be configured in the suricata.yaml file prior to using the new Virus Total Scan Feature.  Here's how to enable it:
 
 <b>sudo nano /opt/suricata/etc/suricata/suricata.yaml</b>
 
@@ -20,5 +20,12 @@ find this section in the config:
       force-filestore: yes # force storing of all files<br>
       #waldo: file.waldo # waldo file to store the file_id across runs <br><br>
 
-make yours look like mine.  that's it!  save and run BriarIDS to try out the new feature
+make yours look like mine.  
+
+last add the rule itself into Suricata's rules folder:
+
+<b>sudo nano /opt/suricata/etc/suricata/rules/files.rules</b> 
+alert http any any -> any any (msg:"FILE store all"; filestore; sid:1; rev:1;)
+
+save the newly created rule and that's it!  Run BriarIDS to try out the new feature
 
