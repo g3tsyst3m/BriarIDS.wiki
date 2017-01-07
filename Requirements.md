@@ -6,7 +6,7 @@ Hardware Dependencies
  * https://thepihut.com/search?type=product&q=b
 * **At least an 8GB SDCARD, 16 GB recommended**
  * http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=sd+card+&rh=i%3Aaps%2Ck%3Asd+card+
-* **An ethernet cable and 1 NIC port (Raspberry Pi B unit comes with this NIC requirement)**
+* **An ethernet cable and 1 NIC port OR 1 USB Wifi Dongle works too (Raspberry Pi B unit comes with this NIC requirement)**
   * Contrary to the conventional standard of using two nics, one for monitoring and one for management, you really only need one NIC.  
 * **A Tomato Supported Router.**
  * http://tomato.groov.pl/?page_id=69
