@@ -7,7 +7,7 @@ Hardware Dependencies
 * **At least an 8GB SDCARD, 16 GB recommended**
  * http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=sd+card+&rh=i%3Aaps%2Ck%3Asd+card+
 * **An ethernet cable and 1 NIC port OR 1 USB Wifi Dongle works too (Raspberry Pi B unit comes with this NIC requirement)**
-  * Contrary to the conventional standard of using two nics, one for monitoring and one for management, you really only need one NIC.  
+  * Contrary to the conventional standard of using two nics, one for monitoring and one for management, you really only need one NIC or one available Wifi interface.  
 * **A Tomato Supported Router.**
  * http://tomato.groov.pl/?page_id=69
 * **A computer with an SDCard slot or a USB SDCard to write the Raspbian OS image**
