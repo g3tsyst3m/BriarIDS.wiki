@@ -1,4 +1,4 @@
-**<u>Setup instructions for copying WAN packets over to your Raspberry PI box using Tomato firmware</u>**
+**<u>Setup instructions for copying LAN/WAN packets over to your Raspberry PI box using Tomato firmware</u>**
 
 ***
 
