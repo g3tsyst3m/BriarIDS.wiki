@@ -9,7 +9,7 @@ Update 1/7/2017:  This is now automated in the current build of BriarIDS and no 
 
 Now try: **sudo python BriarIDS.py**
 <hr>
-<b>If you've installed Snorby yourself and it is not displaying captured logs...</b>
+<b>For those that have opted to install Snorby and it is not displaying captured logs...</b>
 
 make sure Barnyard is running:
 
