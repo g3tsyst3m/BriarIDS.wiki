@@ -4,7 +4,7 @@ You can fix this by doing the following as user 'pi': **sudo cp ~/.Xauthority /r
 or issuing the following command as user: 'root'<br>
 **xauth merge /home/pi/.Xauthority**<br><br>
 <b><u>
-Update 1/7/2017:  This is now automated in the current build of BriarIDS and no longer needs to be manually applied
+Update 1/7/2017:  The .Xauthority process is now automated in the current build of BriarIDS and no longer needs to be manually applied
 </b></u><br><br>
 <b>Lib-Canberra-GTK errors?<br></b>
 try this: <b>sudo apt-get install libcanberra-gtk* -y </b>
