@@ -1,5 +1,9 @@
 <b>It is assumed the user has a basic understanding of how Bro and Suricata function, so I will not be going into much detail concerning the inner workings of both products.  I will gladly offer up some helpful config tips on getting Bro and the Critical-Stack agent up and running successfully and monitoring your network traffic</b>
 
+Before doing anything below, please be sure to browse to the URL below and sign up for a free account so you can use Critical Stack's Intel security feeds with Bro: https://intel.criticalstack.com/user/sign_up
+<br>Next, Login to your account at https://intel.criticalstack.com and copy your API key.  You will need this at the end of the bro installation
+
+
 1. All that is required for configuring Bro is to simply edit your node.cfg and networks.cfg files accordingly.  Once final piece to configure is the bro check, install, and restart commands toward the bottom of this page<br>
 <b>My node.cfg is wlan0 for the interface and as for networks.cfg, I added in my public ip with a /32 at the end, like so: 1.1.1.1/32</b><br>
 2. Next, we need to tell the critical-stack agent where our bro bin files are located.  Issue the following commands:<br><b>
