@@ -7,7 +7,7 @@ All that is required for configuring Bro is to simply edit your node.cfg and net
 Next, type <b>deploy</b> and hit [enter]<br>
 <b>My node.cfg is wlan0 for the interface and as for networks.cfg, I added in my public ip with a /32 at the end, like so: 1.1.1.1/32</b> and kept defaults for everything else.<br>
 <hr>
-<b><u>Configuration steps for Critical Stack Agent Below</b></u>
+<b><u>Configuration steps for Critical Stack Agent Below</b></u><br>
 1. Once the bro installation has installed the critical stack agent and you have entered your API key, we should tell the critical-stack agent where our bro bin files are located.  Issue the following commands:<br><b>
 sudo -u critical-stack critical-stack-intel config --set bro.include.path=/opt/nsm/bro/share/bro/site/local.bro<br>
 sudo -u critical-stack critical-stack-intel config --set bro.broctl.path=/opt/nsm/bro/bin/broctl<br>
