@@ -7,16 +7,18 @@ Before doing anything below, please be sure to browse to the URL below and sign 
 1. All that is required for configuring Bro is to simply edit your node.cfg and networks.cfg files accordingly.  Finally, browse to your broctl binary located here: <b>/opt/nsm/bro/bin/broctl</b> and type in <b>sudo ./broctl</b><br>
 Next, type <b>deploy</b> and hit [enter]<br>
 <b>My node.cfg is wlan0 for the interface and as for networks.cfg, I added in my public ip with a /32 at the end, like so: 1.1.1.1/32</b> and kept defaults for everything else.<br>
-2. Next, we need to tell the critical-stack agent where our bro bin files are located.  Issue the following commands:<br><b>
+<hr>
+<b><u>Configuration steps for Critical Stack Agent Below</b></u>
+1. Once the bro installation has installed the critical stack agent and you have entered your API key, we should tell the critical-stack agent where our bro bin files are located.  Issue the following commands:<br><b>
 sudo -u critical-stack critical-stack-intel config --set bro.include.path=/opt/nsm/bro/share/bro/site/local.bro<br>
 sudo -u critical-stack critical-stack-intel config --set bro.broctl.path=/opt/nsm/bro/bin/broctl<br>
 sudo -u critical-stack critical-stack-intel config --set bro.path=/opt/nsm/bro/bin/bro</b><br>
-3. Next, pull down your intel feeds which will monitor the type of traffic you've selected in your intel feed<br>
+2. Next, pull down your intel feeds which will monitor the type of traffic you've selected in your intel feed<br>
 <b>sudo -u critical-stack critical-stack-intel pull</b> <br>
-4. Next, change some permissions on your critical-stack directory and it's sudoers file:<br>
+3. Next, change some permissions on your critical-stack directory and it's sudoers file:<br>
 <b>sudo chmod -R 777 /opt/nsm/bro/share/bro/site/local.bro<br>
 sudo chown critical-stack:critical-stack /etc/sudoers.d/99-critical-stack</b><br>
-5. Lastly, issue one last pull command:<br>
+4. Lastly, issue one last pull command:<br>
 <b>sudo -u critical-stack critical-stack-intel pull</b><br>
 <b>Your debugging information should look similar to mine below after this command completes</b><br><br>
 critical-stack 16:42:06 [ERROR] Unable to change permissions for: /opt/nsm/bro/share/bro/site/local.bro (you can ignore this)<br>
