@@ -3,6 +3,9 @@
 Before doing anything below, please be sure to browse to the URL below and sign up for a free account so you can use Critical Stack's Intel security feeds with Bro: https://intel.criticalstack.com/user/sign_up
 <br>Next, Login to your account at https://intel.criticalstack.com and copy your API key.  You will need this at the end of the bro installation
 
+<b><center><h3>UPDATE!!!</b></h3><hr>
+A good deal of this information below, if not all of it, has not been automated as of 1/12/2017 within the BriariIDS menu
+</center><br><hr><br>
 All that is required for configuring Bro is to simply edit your node.cfg and networks.cfg files accordingly.  Finally, browse to your broctl binary located here: <b>/opt/nsm/bro/bin/broctl</b> and type in <b>sudo ./broctl</b><br>
 Next, type <b>deploy</b> and hit [enter]<br>
 <b>My node.cfg is wlan0 for the interface and as for networks.cfg, I added in my public ip with a /32 at the end, like so: 1.1.1.1/32</b> and kept defaults for everything else.<br>
