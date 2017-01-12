@@ -15,7 +15,7 @@ sudo -u critical-stack critical-stack-intel config --set bro.path=/opt/nsm/bro/b
 2. Next, change some permissions on your critical-stack directory and it's sudoers file:<br>
 <b>sudo chmod -R 777 /opt/nsm/bro/share/bro/site/local.bro<br>
 sudo chown critical-stack:critical-stack /etc/sudoers.d/99-critical-stack</b><br>
-3. Lastly, issue a pull request:<br>
+3. Issue a pull request:<br>
 <b>sudo -u critical-stack critical-stack-intel pull</b><br>
 <b>Your debugging information should look similar to mine below after this command completes</b><br><br>
 critical-stack 16:42:06 [ERROR] Unable to change permissions for: /opt/nsm/bro/share/bro/site/local.bro (you can ignore this)<br>
@@ -34,4 +34,7 @@ critical-stack 16:42:24 [INFO] 	* sudo broctl install<br>
 critical-stack 16:42:24 [INFO] 	* sudo broctl restart<br>
 critical-stack 16:42:24 [INFO] For automatic restarts run: `critical-stack-intel config --set bro.restart=true`<br>
 critical-stack 16:42:24 [INFO] Intel files located at: /opt/critical-stack/frameworks/intel<br>
-critical-stack 16:42:24 [INFO] API Requests Remaining: 994 of 1000/minute<br>
+critical-stack 16:42:24 [INFO] API Requests Remaining: 994 of 1000/minute<br><br>
+
+4. Lastly, change the sudoers file back to root ownership<br><b>
+sudo chown critical-stack:critical-stack /etc/sudoers.d/99-critical-stack</b><br>
