@@ -1,5 +1,5 @@
 **The crude layout below is how I have this configured for my personal deployment:**
-<img src="https://github.com/musicmancorley/BriarIDS/blob/master/deployimage.png?raw=true">
+<img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/deployimage.png?raw=true">
 
 This will capture information from outside attacks (portscans, web server attacks, etc) against your public IP and also capture internal/INBOUND attacks involving your raspberry pi's internal eth0 IP address.  It will also capture OUTBOUND suspicious activity logged by your internal home network machines/devices.
 
