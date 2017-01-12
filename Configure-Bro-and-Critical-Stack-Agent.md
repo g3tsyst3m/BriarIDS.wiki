@@ -37,4 +37,4 @@ critical-stack 16:42:24 [INFO] Intel files located at: /opt/critical-stack/frame
 critical-stack 16:42:24 [INFO] API Requests Remaining: 994 of 1000/minute<br><br>
 
 4. Lastly, change the sudoers file back to root ownership<br><b>
-sudo chown critical-stack:critical-stack /etc/sudoers.d/99-critical-stack</b><br>
+sudo chown root:root /etc/sudoers.d/99-critical-stack</b><br>
