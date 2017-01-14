@@ -22,7 +22,7 @@ find this section in the config:
 
 make yours look like my config above  
 
-last add the rule itself into Suricata's rules folder:
+If you would like alerts for each time a file is extracts, feel free to add the rule itself into Suricata's rules folder:
 
 <b>sudo nano /opt/suricata/etc/suricata/rules/files.rules</b><br> 
 alert http any any -> any any (msg:"FILE store all"; filestore; sid:1; rev:1;)
