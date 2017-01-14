@@ -21,11 +21,5 @@ find this section in the config:
       #waldo: file.waldo # waldo file to store the file_id across runs <br><br>
 
 make yours look like my config above  
-<hr>
-If you would like alerts for each time a file is extracted, feel free to add the rule itself into Suricata's rules folder:
 
-<b>sudo nano /opt/suricata/etc/suricata/rules/files.rules</b><br> 
-alert http any any -> any any (msg:"FILE store all"; filestore; sid:1; rev:1;)
-
-save the newly created rule and that's it!  Run BriarIDS to try out the new feature
 
