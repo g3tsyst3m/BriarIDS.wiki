@@ -20,3 +20,5 @@ You can find helpful information below to guide you in setting up your new home-
 [9. Configure Bro and Intel Critical-Stack Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Critical-Stack-Agent)
 
 [10. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
+
+[11. Raspberry PI performance Tips](https://github.com/musicmancorley/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
