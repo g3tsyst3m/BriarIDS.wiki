@@ -4,6 +4,6 @@
 1. Clone the repo! <b>git clone https://github.com/musicmancorley/BriarIDS.git</b>
 2. Next, ssh into your PI: <b>ssh pi@your_pi_ip -X</b>
  * the -X means X-forwarding which will forward the GUI to your computer used to access your PI.
-3. Needs to be run as root user or using sudo: <b>sudo python BriarIDS.py</b>
+3. Needs to be run using sudo: <b>sudo python BriarIDS.py</b>
 5. Now the menu should be visible.  
 6. Once you start the suricata install, an install script can be followed by typing the following in a separate terminal: tail -f /usr/local/src/install_log.log
