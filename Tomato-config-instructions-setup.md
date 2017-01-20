@@ -31,4 +31,4 @@ Next, locate the number in the list next to your PRE and POSTROUTING entry for y
 If you'd like to confirm they exist/deleted,
 do: **iptables -L -t mangle**
 
-More info on iptables and how to list and delete them here: https://www.cyberciti.biz/faq/how-to-iptables-delete-postrouting-rule/
+More info on iptables and how to list and delete them here: <br>https://www.cyberciti.biz/faq/how-to-iptables-delete-postrouting-rule/
