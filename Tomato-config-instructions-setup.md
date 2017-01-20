@@ -24,7 +24,8 @@ that's it for now!
  
 If you want to flush your IPTable rules simply do the following : **iptables -F -t mangle**
 
-if you would like to remove just the iptable rules we created for your pi, do the following: **iptables -n -L -t mangle --line-numbers**<br>
+if you would like to remove just the iptable rules we created for your pi, do the following: 
+<b>iptables -n -L -t mangle --line-numbers</b><br>
 Next, locate the number in the list next to your PRE and POSTROUTING entry for your raspberry pi IP.  Once you locate the number, type this: <b> iptables -t mangle -D PREROUTING [number] </b>
 
 If you'd like to confirm they exist/deleted,
