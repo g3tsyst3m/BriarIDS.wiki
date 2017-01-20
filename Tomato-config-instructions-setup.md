@@ -22,8 +22,10 @@ that's it for now!
 
 **Note**: VLAN2 is your WAN interface btw...
  
-If you want to flush your IPTable rule we just created,
-simply do a : **iptables -F -t mangle**
+If you want to flush your IPTable rules simply do the following : **iptables -F -t mangle**
+
+if you would like to remove just the iptable rules we created for your pi, do the following: **iptables -n -L -t mangle --line-numbers**<br>
+Next, locate the number in the list next to your PRE and POSTROUTING entry for your raspberry pi IP.  Once you locate the number, type this: <b> iptables -t mangle -D PREROUTING [number] </b>
 
 If you'd like to confirm they exist/deleted,
 do: **iptables -L -t mangle**
