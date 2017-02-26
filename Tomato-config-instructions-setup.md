@@ -15,6 +15,12 @@
 
 How about individual devices?  try this (192.168.1.134 is simply an example machine):<br> <b>/usr/sbin/iptables -t mangle -I PREROUTING -s 192.168.1.134/32 -j ROUTE --gw [RaspberryPI-IP-address] --tee </b>
 
+<b>UPDATED OPTIMUM CONFIGURATION BELOW:</b><br>
+Range of IPs:<br><b>
+/usr/sbin/iptables -t mangle -A PREROUTING -m iprange --src-range 192.168.1.102-192.168.1.254 -j ROUTE -
+-gw [RaspberryPI-IP-address] --tee<br>
+/usr/sbin/iptables -t mangle -A POSTROUTING -m iprange --src-range 192.168.1.102-192.168.1.254 -j ROUTE -
+-gw [RaspberryPI-IP-address] --tee</b><br>
 that's it for now!
 ***
 
