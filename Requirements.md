@@ -17,5 +17,8 @@ Software Dependencies
 ============================================
 **I would strongly recommend issuing a sudo apt-get update and sudo apt-get upgrade before installing, just to be on the safe side and up-to-date.  I've tried including all the dependencies in the install scripts themselves.  Let me know if I missed something.  If you install DietPI without any essential packages, xterm will not come installed by default.  Be sure to install it prior to installing any Briar packages by issuing a sudo apt-get install xterm**
 
-* You can use ssh -X for x forwarding OR the Xming software package for forwarding the GUI that gets displayed on the PI over to your main computer
- * https://sourceforge.net/projects/xming/
+* Linux users: You can use ssh -X for x forwarding
+* Windows users: you will need to install the Xming software package for forwarding the GUI that gets displayed on the PI over to your main computer
+ * https://sourceforge.net/projects/xming/ <br>
+from there, connect using putty by configuring your x-window manager like so:<br>
+<img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/putty_xconf.png">
