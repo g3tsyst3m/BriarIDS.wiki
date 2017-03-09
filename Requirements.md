@@ -12,8 +12,6 @@ Hardware Dependencies
  * http://tomato.groov.pl/?page_id=69
 * **A computer with an SDCard slot or a USB SDCard to write the Raspbian OS image**
  * http://www.amazon.com/IOGEAR-MicroSD-Reader-Writer-GFR204SD/dp/B0046TJG1U
-* **Raspbian OS**
- * https://www.raspberrypi.org/downloads/raspbian/
 
 Software Dependencies
 ============================================
