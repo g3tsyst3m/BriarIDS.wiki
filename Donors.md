@@ -1,0 +1,5 @@
+### This section is devoted to our Donors, who I owe a tremendous debt of gratitude. Thank you all for your generous support of BriarIDS and furthering the potential of IoT technology!
+
+1. Joseph Trungale
+2. Veerappan Chandra Sekar
+
