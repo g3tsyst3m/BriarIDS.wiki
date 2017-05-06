@@ -2,7 +2,7 @@
 
 ***
 
-1. After you setup the Tomato, enable SSH and DISABLE telnet for obvious reasons
+1. After you setup the Tomato Firmware, enable SSH and DISABLE telnet for obvious reasons
 2. SSH into your Tomato Router.  You will be greeted with a friendly banner message
 3. Issue the commands below accordingly to monitor your entire LAN/WAN traffic.  The commands below have been updated recently and seem to cooperate much better without hardly any noticable slowdown with network speeds, etc:<br>
 <b>/sbin/modprobe ipt_ROUTE</b><br>
