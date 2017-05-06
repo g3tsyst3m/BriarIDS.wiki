@@ -29,7 +29,7 @@ More information about this feature can be found [HERE](https://github.com/music
 
 <b><u>Setting up your network TAP</b></u><br><br>
 
-This portion of the installation is critical, as you will only capture packets from your raspberry PI if you don't do this.  Basically, you need some way of collecting the packets from your network and copying them to your PI's monitoring interface.  To do this, I use alreayd available resources here at my house, a linksys router that supports Tomato firmware.  Go [HERE](http://tomato.groov.pl/download/K26RT-N/build5x-124-EN/Linksys%20E-series/) to search for your specific router model firmware.  Once downloaded, go [HERE](https://learntomato.com/how-to-flash-a-router-tomato-firmware-shibby-mod/) to learn how to install it.<br><br>
+This portion of the installation is critical, as you will only capture packets from your raspberry PI if you don't do this.  Basically, you need some way of collecting the packets from your network and copying them to your PI's monitoring interface.  To do this, I use already available resources here at my house, a linksys router that supports Tomato firmware.  Go [HERE](http://tomato.groov.pl/download/K26RT-N/build5x-124-EN/Linksys%20E-series/) to search for your specific router model firmware.  Once downloaded, go [HERE](https://learntomato.com/how-to-flash-a-router-tomato-firmware-shibby-mod/) to learn how to install it.<br><br>
 
 Finally, you need to configure your Tomato router's IPTABLES to copy packets to your PI unit.  I've included detailed steps to achieve this [HERE](https://github.com/musicmancorley/BriarIDS/wiki/Tomato-config-instructions-setup).
 
