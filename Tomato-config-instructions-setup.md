@@ -17,8 +17,8 @@
 * From here you can paste iptables rules
   * You do NOT need to add in /usr/sbin/ when adding iptables using this method.  Only when you are testing iptables directly using the console/SSH
 * simply do: 
-  *iptables -t mangle -A PREROUTING -j ROUTE --gw [Rpi IP address] --tee
-  *iptables -t mangle -A POSTROUTING -j ROUTE --gw [Rpi IP address] --tee
+  * iptables -t mangle -A PREROUTING -j ROUTE --gw [Rpi IP address] --tee
+  * iptables -t mangle -A POSTROUTING -j ROUTE --gw [Rpi IP address] --tee
 * Reboot to take effect
 
 <b><u>Additional configuration options</b></u><br>
