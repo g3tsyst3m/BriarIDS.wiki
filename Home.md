@@ -1,5 +1,5 @@
 ###Welcome to the BriarIDS wiki!  
-You can find helpful information below to guide you in setting up your new home-based network IDS
+You can find helpful information below to guide you in setting up your new home-based network IDS<br>
 Cannot find an answer to your question?  Reach out to me here: https://groups.google.com/forum/#!forum/briarids
 
 [1. Requirements](https://github.com/musicmancorley/BriarIDS/wiki/Requirements)
