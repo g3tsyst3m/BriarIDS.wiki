@@ -11,6 +11,12 @@
 
 4. Watch the packets start to roll in to your IDS!
 
+<b><u>Saving your IP tables</b></u>
+* Navigate to Administration -> Scripts
+* Select the Firewall tab
+* From here you can paste iptables rules
+* Reboot to take effect
+
 <b><u>Additional configuration options</b></u><br>
 
 How about individual devices?  try this (192.168.1.134 is simply an example machine):<br> <b>/usr/sbin/iptables -t mangle -I PREROUTING -s 192.168.1.134/32 -j ROUTE --gw [RaspberryPI-IP-address] --tee </b>
