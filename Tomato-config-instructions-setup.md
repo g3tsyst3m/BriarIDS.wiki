@@ -4,17 +4,21 @@
 
 1. After you setup the Tomato Firmware, enable SSH and DISABLE telnet for obvious reasons
 2. SSH into your Tomato Router.  You will be greeted with a friendly banner message
-3. Issue the commands below accordingly to monitor your entire LAN/WAN traffic.  The commands below have been updated recently and seem to cooperate much better without hardly any noticable slowdown with network speeds, etc:<br>
+3. Issue the commands below accordingly to monitor your entire LAN/WAN traffic.  The commands below have been updated recently and seem to cooperate much better without hardly any noticeable slowdown with network speeds, etc:<br>
 <b>/sbin/modprobe ipt_ROUTE</b><br>
 <b>/usr/sbin/iptables -t mangle -A PREROUTING -j ROUTE --gw [Rpi IP address] --tee </b><br>
 <b>/usr/sbin/iptables -t mangle -A POSTROUTING -j ROUTE --gw [Rpi IP address] --tee </b>
 
-4. Watch the packets start to roll in to your IDS!
+4. Watch the packets start to roll in to your IDS!  Keep in mind that this is temporary and you will need to save these iptables once you confirm they are working as expected.  They will remain until the router is rebooted.  I've included information below on how to save iptables, that way they will remain if the router is rebooted.
 
 <b><u>Saving your IP tables</b></u>
 * Navigate to Administration -> Scripts
 * Select the Firewall tab
 * From here you can paste iptables rules
+  * You do NOT need to add in /usr/sbin/ when adding iptables using this method.  Only when you are testing iptables directly using the console/SSH
+* simply do: 
+  *iptables -t mangle -A PREROUTING -j ROUTE --gw [Rpi IP address] --tee
+  *iptables -t mangle -A POSTROUTING -j ROUTE --gw [Rpi IP address] --tee
 * Reboot to take effect
 
 <b><u>Additional configuration options</b></u><br>
