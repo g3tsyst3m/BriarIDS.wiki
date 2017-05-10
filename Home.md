@@ -23,3 +23,5 @@ Cannot find an answer to your question?  Reach out to me here: https://groups.go
 [10. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
 
 [11. Raspberry PI performance Tips](https://github.com/musicmancorley/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
+
+[12. Our Donors](https://github.com/musicmancorley/BriarIDS/wiki/Donors)
