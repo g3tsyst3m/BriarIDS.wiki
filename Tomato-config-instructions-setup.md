@@ -13,12 +13,12 @@
 
 <b><u>Saving your IP tables</b></u>
 * Navigate to Administration -> Scripts
-* Select the Firewall tab
+* Select the <b>Firewall</b> tab
 * From here you can paste iptables rules
   * You do NOT need to add in /usr/sbin/ when adding iptables using the GUI method.  Only when you are testing iptables directly using the console/SSH
 * simply do something similar to what I've done in the image below: 
   * <img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/firewall_settings.png?raw=true">
-* Next, open the Init Tab and do what I've done in the image below:
+* Next, open the <b>Init</b> Tab and do what I've done in the image below:
   * <img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/init_settings.png?raw=true">
 * Save + Reboot to take effect
 
