@@ -4,7 +4,7 @@
 1. First, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
 ( the -X means X-forwarding which will forward the GUI to your computer used to access your PI. )<br>
 2. Next, clone the repo! <b>git clone [https://github.com/musicmancorley/BriarIDS.git](https://github.com/musicmancorley/BriarIDS.git)</b>
-3. You should now be able to run the program: <b>sudo python BriarIDS.py </b> or if running as root simply <b> python BriarIDS.py</b>.  The main menu should now be visible.<br><br>
+3. You should now be able to run the program: <b>sudo python briar_ids.py </b> or if running as root simply <b> python briar_ids.py</b>.  The main menu should now be visible.<br><br>
 
 <b><u>Understanding the Menu</b></u><br><br>
 <img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/suri_inst.png?raw=true">
