@@ -1,14 +1,18 @@
 
 **UPDATE 7/31/2017:** <br> I have received generous support from Tyler Ebel in forking BriarIDS and adding in support for pip install functionality.  From now on, this project will be available for installation via python pip, and will be the recommended installation route.<br>
-Either myself or Tyler will include all the necessary instructions below on how to install Briar via python pip below
-
+Either myself or Tyler will be including all the necessary instructions below on how to install BriarIDS via python pip 
 
 **<u>The software dependencies will install automatically for you when running the install scripts via the GUI.  I'd recommend doing an apt-get update and apt-get upgrade prior to running Briar so apt can grab all the latest packages</u>**<br><br>
 <b><u>The Setup</b></u><br>
 1. First, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
 ( the -X means X-forwarding which will forward the GUI to your computer used to access your PI. )<br>
 2. Next, clone the repo! <b>git clone [https://github.com/musicmancorley/BriarIDS.git](https://github.com/musicmancorley/BriarIDS.git)</b>
-3. You should now be able to run the program: <b>sudo python briar_ids.py </b> or if running as root simply <b> python briar_ids.py</b>.  The main menu should now be visible.<br><br>
+3. Install pip: <b>sudo apt-get install python-pip</b> (should be on raspi by default)
+4. <b>sudo python setup.py install</b><br>
+
+That's all there is to it!  You should now be able to run the program anywhere in your terminal by simply typing in:<b> briar</b><br>
+The main GUI menu should now be visible<br>
+<b>NOTE:</b><br> For users of the original briar interface, you may still run briar via the traditional method by browsing to the briarids subfolder and running  <b>sudo python briar_ids.py </b> or if running as root simply <b> python briar_ids.py</b>.  <br><br>
 
 <b><u>Understanding the Menu</b></u><br><br>
 <img src="https://github.com/musicmancorley/BriarIDS/blob/master/images/suri_inst.png?raw=true">
