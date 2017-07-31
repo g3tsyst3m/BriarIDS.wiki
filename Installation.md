@@ -7,8 +7,9 @@ Either myself or Tyler will be including all the necessary instructions below on
 1. First, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
 ( the -X means X-forwarding which will forward the GUI to your computer used to access your PI. )<br>
 2. Next, clone the repo! <b>git clone [https://github.com/musicmancorley/BriarIDS.git](https://github.com/musicmancorley/BriarIDS.git)</b>
-3. Install pip: <b>sudo apt-get install python-pip</b> (should be on raspi by default)
-4. <b>sudo python setup.py install</b><br>
+3. Now, cd into the directory: <b>cd BriarIDS</b>
+4. Install pip: <b>sudo apt-get install python-pip</b> (should be on raspi by default)
+5. <b>sudo python setup.py install</b><br>
 
 That's all there is to it!  You should now be able to run the program anywhere in your terminal by simply typing in:<b> briar</b><br>
 The main GUI menu should now be visible<br>
