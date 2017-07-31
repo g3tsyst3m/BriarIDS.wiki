@@ -1,4 +1,8 @@
 
+**UPDATE:** <br> I have received generous support from Tyler Ebel in forking BriarIDS and adding in support for pip install functionality.  From now on, this project will be available for installation via python pip, and will be the recommended installation route.<br>
+Either myself or Tyler will include all the necessary instructions below on how to install Briar via python pip below
+
+
 **<u>The software dependencies will install automatically for you when running the install scripts via the GUI.  I'd recommend doing an apt-get update and apt-get upgrade prior to running Briar so apt can grab all the latest packages</u>**<br><br>
 <b><u>The Setup</b></u><br>
 1. First, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
