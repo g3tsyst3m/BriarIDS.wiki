@@ -1,5 +1,5 @@
 
-**UPDATE:** <br> I have received generous support from Tyler Ebel in forking BriarIDS and adding in support for pip install functionality.  From now on, this project will be available for installation via python pip, and will be the recommended installation route.<br>
+**UPDATE 7/31/2017:** <br> I have received generous support from Tyler Ebel in forking BriarIDS and adding in support for pip install functionality.  From now on, this project will be available for installation via python pip, and will be the recommended installation route.<br>
 Either myself or Tyler will include all the necessary instructions below on how to install Briar via python pip below
 
 
