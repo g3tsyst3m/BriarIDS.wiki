@@ -4,9 +4,9 @@ Either myself or Tyler will be including all the necessary instructions below on
 
 **<u>The software dependencies will install automatically for you when running the install scripts via the GUI.  I'd recommend doing an apt-get update and apt-get upgrade prior to running Briar so apt can grab all the latest packages</u>**<br><br>
 <b><u>The Setup</b></u><br>
-1. Install pip: <b>sudo apt-get install python-pip</b> (should be on raspi by default)<br>
-2. Next, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
+1. First, ssh into your PI under your preferred user (ex: 'pi' or 'root'): <b>ssh -X pi@your_pi_ip</b><br>
 ( the -X means X-forwarding which will forward the GUI to your computer used to access your PI. )<br>
+2. Now, install pip: <b>sudo apt-get install python-pip</b> (should be on raspi by default)<br>
 3. Next, clone the repo! <b>git clone [https://github.com/musicmancorley/BriarIDS.git](https://github.com/musicmancorley/BriarIDS.git)</b>
 4. Now, cd into the directory: <b>cd BriarIDS</b>
 5. <b>sudo python setup.py install</b><br>
