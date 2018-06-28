@@ -7,9 +7,9 @@ Now, copy your API key.  You will need this at the end of the bro installation
 <hr>
 ok, here's how it works:<br><br>
 
-So the intel.log corresponds to your alienvault feed, and not suricata's/bro's ruleset.  if you do testmyids.com, that will produce an alert via suricata's fast.log and one of the bro logs, but it does nothing for the intel feed.  that requires you to go to a known site from your Alienvault feed.  so for instance, If I go to this site: www.deutcshewelle.com 
+So the intel.log corresponds to your alienvault feed, and not suricata's/bro's ruleset.  if you do testmyids.com, that will produce an alert via suricata's fast.log and one of the bro logs, but it does nothing for the intel feed.  that requires you to go to a known site from your Alienvault feed.  so for instance, If I go to any of the sites listed in my pulse
 ![Alienvault pulse](https://github.com/musicmancorley/BriarIDS/blob/master/images/Capture.PNG?raw=true)
-which is listed in my alienvault feed, I should get an intel.log file. let's check
+I should get an intel.log file. let's check
 
 pi@raspberrypi:/opt/nsm/bro/logs/current $ ls
 
