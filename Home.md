@@ -18,7 +18,7 @@ Cannot find an answer to your question?  Reach out to me here: https://groups.go
 
 [8. Suricata Demo (video)](https://github.com/musicmancorley/BriarIDS/wiki/Suricata-Demo-(Video))
 
-[9. Configure Bro and Intel Critical-Stack Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Critical-Stack-Agent)
+[9. Configure Bro and Alienvault Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
 
 [10. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
 
