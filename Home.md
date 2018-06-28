@@ -14,14 +14,12 @@ Cannot find an answer to your question?  Reach out to me here: https://groups.go
 
 [6. Performance](https://github.com/musicmancorley/BriarIDS/wiki/Performance)
 
-[7. Bro Demo (video/text)](https://github.com/musicmancorley/BriarIDS/wiki/Bro-demo-using-Critical-Stack-agent)
+[7. Suricata Demo (video)](https://github.com/musicmancorley/BriarIDS/wiki/Suricata-Demo-(Video))
 
-[8. Suricata Demo (video)](https://github.com/musicmancorley/BriarIDS/wiki/Suricata-Demo-(Video))
+[8. Configure Bro and Alienvault Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
 
-[9. Configure Bro and Alienvault Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
+[9. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
 
-[10. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
+[10. Raspberry PI performance Tips](https://github.com/musicmancorley/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
 
-[11. Raspberry PI performance Tips](https://github.com/musicmancorley/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
-
-[12. Our Donors](https://github.com/musicmancorley/BriarIDS/wiki/Donors)
+[11. Our Donors](https://github.com/musicmancorley/BriarIDS/wiki/Donors)
