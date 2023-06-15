@@ -13,8 +13,6 @@ You can find helpful information below to guide you in setting up your new home-
 
 [6. Performance](https://github.com/g3tsyst3m/BriarIDS/wiki/Performance)
 
-[7. Suricata Demo (video)](https://github.com/g3tsyst3m/BriarIDS/wiki/Suricata-Demo-(Video))
-
 [8. Configure Bro and Alienvault Agent](https://github.com/g3tsyst3m/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
 
 [9. Virus Total Scanner](https://github.com/g3tsyst3m/BriarIDS/wiki/Virus-Total-Scanner)
