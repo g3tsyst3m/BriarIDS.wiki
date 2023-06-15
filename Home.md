@@ -1,25 +1,24 @@
 ###Welcome to the BriarIDS wiki!  
 You can find helpful information below to guide you in setting up your new home-based network IDS<br>
-Cannot find an answer to your question?  Reach out to me here: https://groups.google.com/forum/#!forum/briarids
 
-[1. Requirements](https://github.com/musicmancorley/BriarIDS/wiki/Requirements)
+[1. Requirements](https://github.com/g3tsyst3m/BriarIDS/wiki/Requirements)
 
-[2. Installation](https://github.com/musicmancorley/BriarIDS/wiki/Installation)
+[2. Installation](https://github.com/g3tsyst3m/BriarIDS/wiki/Installation)
 
-[3. Common Issues](https://github.com/musicmancorley/BriarIDS/wiki/Common-Issues)
+[3. Common Issues](https://github.com/g3tsyst3m/BriarIDS/wiki/Common-Issues)
 
-[4. Deployment Instructions](https://github.com/musicmancorley/BriarIDS/wiki/Deployment-Instructions)
+[4. Deployment Instructions](https://github.com/g3tsyst3m/BriarIDS/wiki/Deployment-Instructions)
 
-[5. Tomato Config](https://github.com/musicmancorley/BriarIDS/wiki/Tomato-config-instructions-setup)
+[5. Tomato Config](https://github.com/g3tsyst3m/BriarIDS/wiki/Tomato-config-instructions-setup)
 
-[6. Performance](https://github.com/musicmancorley/BriarIDS/wiki/Performance)
+[6. Performance](https://github.com/g3tsyst3m/BriarIDS/wiki/Performance)
 
-[7. Suricata Demo (video)](https://github.com/musicmancorley/BriarIDS/wiki/Suricata-Demo-(Video))
+[7. Suricata Demo (video)](https://github.com/g3tsyst3m/BriarIDS/wiki/Suricata-Demo-(Video))
 
-[8. Configure Bro and Alienvault Agent](https://github.com/musicmancorley/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
+[8. Configure Bro and Alienvault Agent](https://github.com/g3tsyst3m/BriarIDS/wiki/Configure-Bro-and-Alienvault-OTX-Agent)
 
-[9. Virus Total Scanner](https://github.com/musicmancorley/BriarIDS/wiki/Virus-Total-Scanner)
+[9. Virus Total Scanner](https://github.com/g3tsyst3m/BriarIDS/wiki/Virus-Total-Scanner)
 
-[10. Raspberry PI performance Tips](https://github.com/musicmancorley/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
+[10. Raspberry PI performance Tips](https://github.com/g3tsyst3m/BriarIDS/wiki/Raspberry-Pi-Helpful-Tips)
 
-[11. Our Donors](https://github.com/musicmancorley/BriarIDS/wiki/Donors)
+[11. Our Donors](https://github.com/g3tsyst3m/BriarIDS/wiki/Donors)
