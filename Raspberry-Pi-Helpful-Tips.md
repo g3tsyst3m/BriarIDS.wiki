@@ -5,5 +5,3 @@ Tired of your Pi not freeing up memory after a process is closed?  Try this:<br>
 </b>
 
 Then type in 'htop' and if you haven't already installed it, well, install it.  Next, check out the amazing improvement in memory allocation!
-
--Robbie
