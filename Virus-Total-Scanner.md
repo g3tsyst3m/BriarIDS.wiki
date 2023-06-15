@@ -1,7 +1,5 @@
 With the newly added Virus Total File extraction scanner, you have the capability of scanning .exe, .zip, and .php files to check if any malicious filetypes were downloaded on your LAN.  
 
-Video Demo: https://youtu.be/0Q8B9atBaFs
-
 How it works
 ============
 While Suricata pulls in packets it simultaneously looks for files within those packets and extracts them for you.  These get placed here: <b>/var/log/suricata/files/</b>
